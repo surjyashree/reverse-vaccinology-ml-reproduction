@@ -1,13 +1,6 @@
-reverse-vaccinology-ml/
-│
-├── paper/
-│   └── paper.pdf
-│
-├── notes/
-│   └── summary.md
-│
-├── src/
-│
-├── data/
-│
-└── README.md
+Paper Summary: Heinson et al. (2019)
+
+* **Problem:** Reverse vaccinology (RV) uses computational methods to discover bacterial vaccine candidates directly from amino acid sequences. Prior ML studies relied on complex classifiers (like Support Vector Machines) or linear regression (unsuitable for binary outcomes), and lacked species-level generalization testing for novel emerging pathogens.
+* **Dataset:** The **BPAD200** dataset contains 400 proteins across 40 bacterial species: 200 known Bacterial Protective Antigens (BPAs, showing $p < 0.05$ protection in animal models) and 200 non-BPAs matched by species and subcellular localization, filtered via BLASTP to ensure no non-BPA shares $>98\%$ similarity with a BPA or $E$-value $>10 \times 10^{-3}$ with other non-BPAs. Each protein has 525 features extracted from 34 bioinformatics annotation tools.
+* **Models & Features:** Evaluates **Logistic Regression**, **Support Vector Machines** (Linear, RBF, Polynomial), **Decision Trees**, and **Random Forests** (10, 100, and 1000 trees) in `scikit-learn`. Features are scaled to `[-1, 1]`, and **Greedy Backward Feature Elimination (GBFE)** selects the top 10 most informative features (led by `MBAAgl7_CorCount`, predicting MHC class II binding).
+* **Evaluation:** Uses **Area Under the ROC Curve (AUC)** via two validation schemes: **Leave-Tenth-Out Cross-Validation (LTOCV)** (10-fold CV across all 400 proteins) and **Leave-One-Bacteria-Out Validation (LOBOV)** (holding out all proteins from one species with $>4$ examples across $n=25$ species as the test set).
