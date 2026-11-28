@@ -1,0 +1,26 @@
+Species,Total_Proteins,BPAs,Non_BPAs,AUC
+Legionella pneumophila,6,3,3,1.0
+Borrelia burgdorferi,7,1,6,1.0
+Haemophilus influenzae,12,6,6,0.9444444444444444
+Bacillus anthracis,8,4,4,0.9375
+Chlamydophila pneumoniae,8,4,4,0.9375
+Pseudomonas aeruginosa,7,3,4,0.9166666666666666
+Bordetella pertussis,6,3,3,0.888888888888889
+Treponema pallidum,8,4,4,0.875
+Streptococcus suis,10,5,5,0.8400000000000001
+Brucella abortus,18,9,9,0.8148148148148148
+Streptococcus pneumoniae,30,15,15,0.8088888888888889
+Campylobacter jejuni,6,3,3,0.7777777777777779
+Mycobacterium tuberculosis,33,17,16,0.7536764705882353
+Brucella melitensis,12,6,6,0.75
+Helicobacter pylori,16,8,8,0.75
+Escherichia coli,28,14,14,0.7397959183673469
+Streptococcus pyogenes,36,18,18,0.6882716049382716
+Mycobacterium bovis,5,2,3,0.6666666666666667
+Salmonella enterica,12,6,6,0.6666666666666666
+Leptospira interrogans,14,7,7,0.6122448979591837
+Yersinia pestis,12,6,6,0.5833333333333333
+Staphylococcus aureus,10,5,5,0.56
+Streptococcus agalactiae,22,11,11,0.5537190082644629
+Neisseria meningitidis,16,8,8,0.5
+Chlamydia trachomatis,8,4,4,0.4375
