@@ -73,7 +73,14 @@ Holding out each bacterial species with $>4$ examples ($n = 25$ species) as an u
 - **Random Split Seed:** Exact 10-fold LTOCV fold assignments were not published in the manuscript; using `StratifiedKFold(n_splits=10, shuffle=True, random_state=42)` reproduces every relative model ranking and within-`0.01` mean AUC values.
 - **Hardware & Runtime:** All experiments execute on CPU in under 15 seconds without GPU acceleration.
 
----
+---### Visual Reproductions
+
+![Classifier Comparison (Fig 2)](results/fig2_ltocv_comparison.png)
+![Feature Selection Impact (Fig 3)](results/fig3_feature_selection_boxplot.png)
+![Backward Elimination Curve (Fig 4)](results/fig4_gbfe_accuracy_curve.png)
+![Leave-One-Bacteria-Out Validation (Fig 6)](results/fig6_lobov_species_auc.png)
+![Extension Feature Importance](results/ext_feature_importance.png)
+
 
 ## Project Extensions (Step 8)
 
